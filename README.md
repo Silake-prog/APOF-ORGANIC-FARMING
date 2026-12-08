@@ -13,7 +13,8 @@ Ouvrez la page **[Releases](../../releases/latest)** et prenez le fichier de vot
 | Système | Fichier |
 |---|---|
 | Windows 10 ou 11 | `APOF-Setup-<version>.exe` |
-| Mac (macOS 11 ou plus récent) | `APOF-macos.zip` |
+| Mac à puce Apple (M1, M2, M3…), macOS 11 ou plus récent | `APOF-macos-apple.zip` |
+| Mac à processeur Intel, macOS 11 ou plus récent | `APOF-macos-intel.zip` |
 
 Il n'y a rien d'autre à installer : ni Python ni terminal. L'application contient le calcul, le catalogue des cultures avec ses
 sources et les pages.
@@ -30,7 +31,10 @@ sources et les pages.
 
 ### Mac
 
-1. Décompressez `APOF-macos.zip` et glissez **APOF** dans le dossier **Applications**.
+Pour savoir quel fichier prendre : menu Apple  › **À propos de ce Mac**. « Puce Apple M… » → `APOF-macos-apple.zip` ;
+« Processeur … Intel » → `APOF-macos-intel.zip`. Le mauvais fichier donne « n'est pas pris en charge sur ce Mac ».
+
+1. Décompressez le fichier `.zip` et glissez **APOF** dans le dossier **Applications**.
 2. Au premier lancement, macOS dit « Apple n'a pas pu confirmer… » (l'application n'est pas notarisée par Apple). Cliquez
    **Terminé**, ouvrez **Réglages Système › Confidentialité et sécurité**, descendez jusqu'à « APOF a été bloquée… », cliquez
    **Ouvrir quand même** et confirmez. Une fois suffit.
